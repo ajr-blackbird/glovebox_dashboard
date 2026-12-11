@@ -1,6 +1,6 @@
 import msal
-import requests
 import pandas as pd
+import requests
 
 TENANT_ID = "9604be93-3a1c-455b-ad60-3413fb5062c7"
 CLIENT_ID = "88423d6a-46fc-4882-ac30-95012d4d0829"
